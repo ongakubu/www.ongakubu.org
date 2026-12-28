@@ -90,6 +90,7 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 	</div>
 	<div class="paper">
 		<h2 class="linetitle">曲目</h2>
+		<!-- 必要に応じて行数を増やす -->
 		<h3 class="linetitle">【団体名】</h3>
 		<p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
 		<h3 class="linetitle">【団体名】</h3>
