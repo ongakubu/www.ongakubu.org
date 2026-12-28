@@ -78,8 +78,8 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 	<div class="paper">
 		<h2 class="linetitle">【演奏会名】</h2>
 		<!-- チラシ画像がある場合は次の2行のファイル名を書き換えてください。ない場合は下2行を消してください -->
-		<p class="bodytext"><a href="image/ファイル名.pdf"><img src="image/ファイル名.jpg" style="max-width:100%;"></a></p>
-		<p class="bodytext">タップでチラシPDFを開く</p>
+		<p class="bodytext" style="text-align:center;"><a href="image/ファイル名.pdf"><img src="image/ファイル名.jpg" style="width:100%;max-width:600px;"></a></p>
+		<p class="bodytext" style="text-align:center;">タップでチラシPDFを開く</p>
 		<table>
 			<tr><th class="left">日付</th><td class="left">【2027年◯月◯日（◯）】</td></tr>
 			<tr><th class="left">時間</th><td class="left">【◯:◯◯開場、◯:◯◯開演】</td></tr>
