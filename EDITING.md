@@ -54,47 +54,49 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 <!doctype html>
 <html>
 <head>
-    <title>【演奏会名】 | Gakushuin Music Society</title>
-    <meta name="description" content="【演奏会名】 Gakushuin Music Society, since 1922. All rights reserved.">
-    <link rel="icon" href="/image/favicon.ico">
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="/css/style.css">
+	<title>【演奏会名】 | Gakushuin Music Society</title>
+	<meta name="description" content="【演奏会名】 Gakushuin Music Society, since 1922. All rights reserved.">
+	<link rel="icon" href="/image/favicon.ico">
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-    <nav class="global-navbar">
-        <div class="global-navbar-logo"><a href="/">学習院輔仁会音楽部</a></div>
-        <ul class="global-navlinks">
-            <input type="checkbox" id="checkbox_toggle" />
-            <label for="checkbox_toggle" class="global-navbar-hamburger">&#9776;</label>
-            <div class="global-navbar-menu">
-                <li><a href="/#Concert">Concert</a></li>
-                <li><a href="/#News">News</a></li>
-                <li><a href="/support/">Support</a></li>
-                <li><a href="/contact/">Contact</a></li>
-            </div>
-        </ul>
-    </nav>
-    <div class="paper">
-        <h2 class="linetitle">【演奏会名】</h2>
-        <!-- チラシ画像がある場合は次の2行のファイル名を書き換えてください。ない場合は下2行を消してください -->
-        <p class="bodytext"><a href="/image/ファイル名.pdf"><img src="/image/ファイル名.jpg" style="max-width:100%;"></a></p>
-        <p class="bodytext">タップでチラシPDFを開く</p>
-        <table>
-            <tr><th class="left">日付</th><td class="left">【2027年◯月◯日（◯）】</td></tr>
-            <tr><th class="left">時間</th><td class="left">【◯:◯◯開場、◯:◯◯開演】</td></tr>
-            <tr><th class="left">会場</th><td class="left">【会場名】</td></tr>
-            <tr><th class="left">チケット</th><td class="left">【無料／有料、予約方法など】</td></tr>
-            <tr><th class="left">お問い合わせ</th><td class="left"><a href="/contact/">お問い合わせフォーム</a>より</td></tr>
-        </table>
-    </div>
-    <div class="paper">
-        <h2 class="linetitle">曲目</h2>
-        <h3 class="linetitle">【団体名】</h3>
-        <p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
-        <h3 class="linetitle">【団体名】</h3>
-        <p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
-    </div>
+	<nav class="global-navbar">
+		<div class="global-navbar-logo"><a href="/">学習院輔仁会音楽部</a></div>
+		<ul class="global-navlinks">
+			<input type="checkbox" id="checkbox_toggle" />
+			<label for="checkbox_toggle" class="global-navbar-hamburger">&#9776;</label>
+			<div class="global-navbar-menu">
+				<li><a href="/#Concert">Concert</a></li>
+				<li><a href="/#News">News</a></li>
+				<li><a href="/support/">Support</a></li>
+				<li><a href="/contact/">Contact</a></li>
+			</div>
+		</ul>
+	</nav>
+	<div class="paper">
+		<h2 class="linetitle">【演奏会名】</h2>
+		<!-- チラシ画像がある場合は次の2行のファイル名を書き換えてください。ない場合は下2行を消してください -->
+		<p class="bodytext"><a href="/image/ファイル名.pdf"><img src="/image/ファイル名.jpg" style="max-width:100%;"></a></p>
+		<p class="bodytext">タップでチラシPDFを開く</p>
+		<table>
+			<tr><th class="left">日付</th><td class="left">【2027年◯月◯日（◯）】</td></tr>
+			<tr><th class="left">時間</th><td class="left">【◯:◯◯開場、◯:◯◯開演】</td></tr>
+			<tr><th class="left">会場</th><td class="left">【会場名】</td></tr>
+			<tr><th class="left">チケット</th><td class="left">【無料／有料、予約方法など】</td></tr>
+			<tr><th class="left">お問い合わせ</th><td class="left"><a href="/contact/">お問い合わせフォーム</a>より</td></tr>
+		</table>
+	</div>
+	<div class="paper">
+		<h2 class="linetitle">曲目</h2>
+		<h3 class="linetitle">【団体名】</h3>
+		<p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
+		<h3 class="linetitle">【団体名】</h3>
+		<p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
+	</div>
+	<footer class="copyright">Copyright&nbsp;&copy;&nbsp;<span id="year"></span>&nbsp;Gakushuin&nbsp;Music&nbsp;Society</footer>
+	<script type="text/javascript" src="/js/script.js"></script>
 </body>
 </html>
 ```
