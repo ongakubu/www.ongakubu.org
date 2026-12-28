@@ -26,8 +26,8 @@
 
 ### 画像（チラシなど）を入れたいとき
 
-1. **image** フォルダを開く → **Add file → Upload files** でアップロードしてコミットする
-2. ページの中では `<img src="/image/ファイル名.jpg" style="max-width:100%;">` と書くと表示される
+1. ページのフォルダ（index.htmlがあるフォルダ）を開く → **Add file → Upload files** で、「image」フォルダに入れた画像をフォルダごとドラッグ＆ドロップしてコミットする
+2. ページの中では `<img src="image/ファイル名.jpg" style="max-width:100%;">` と書くと表示される
 3. 画像は事前にサイズを落としておく（目安：横1200px以下、数百KB程度）
 
 ### チラシのPDFを載せたいとき
@@ -38,7 +38,7 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 2. 変換した画像を上の「画像」の手順でアップロードして表示する
 3. PDF自体もアップロードして、画像をタップしたらPDFが開く形にすると親切設計である
 
-   `<a href="/image/ファイル名.pdf"><img src="/image/ファイル名.jpg" style="max-width:100%;"></a>`
+   `<a href="image/ファイル名.pdf"><img src="image/ファイル名.jpg" style="max-width:100%;"></a>`
 
    タップできることが分かるよう、画像の下に「タップでチラシPDFを開く」と一言添えておくとよい
 
@@ -78,7 +78,7 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 	<div class="paper">
 		<h2 class="linetitle">【演奏会名】</h2>
 		<!-- チラシ画像がある場合は次の2行のファイル名を書き換えてください。ない場合は下2行を消してください -->
-		<p class="bodytext"><a href="/image/ファイル名.pdf"><img src="/image/ファイル名.jpg" style="max-width:100%;"></a></p>
+		<p class="bodytext"><a href="image/ファイル名.pdf"><img src="image/ファイル名.jpg" style="max-width:100%;"></a></p>
 		<p class="bodytext">タップでチラシPDFを開く</p>
 		<table>
 			<tr><th class="left">日付</th><td class="left">【2027年◯月◯日（◯）】</td></tr>
@@ -90,7 +90,6 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 	</div>
 	<div class="paper">
 		<h2 class="linetitle">曲目</h2>
-		<!-- 必要に応じて行数を増やす -->
 		<h3 class="linetitle">【団体名】</h3>
 		<p class="bodytext">【曲名】<br>作詞：【　】／作曲：【　】<br>指揮：【　】／伴奏：【　】</p>
 		<h3 class="linetitle">【団体名】</h3>
@@ -108,4 +107,3 @@ PDFはそのまま埋め込むとスマホで表示が崩れることがある�
 		<h3 class="linetitle">【演奏会名】</h3>
 		<p class="bodytext">日付：【20〇〇年◯月◯日（◯）】<br>時間：開場◯:◯◯、開演◯:◯◯<br>会場：【会場名】</p>
 		<p class="bodytext"><a href="/フォルダ名/">詳細をみる</a></p>
-```
